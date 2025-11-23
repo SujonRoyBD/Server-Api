@@ -2,7 +2,7 @@ const express = require("express");
 const router = express.Router();
 
 let users = [
-  { id: 1, name: "Sujon", email: "ereererwerwereser", password:"2323"},
+  { id: 1, name: "Sujon", email: "sujonbdcalling@gmail.com", password:"1234"},
   { id: 2, name: "Robin", email: "ereererewrreser", password:"4353"},
   { id: 3, name: "Sujosdfn", email: "ereefasfdrereser", password:"2sdfs323"},
   { id: 4, name: "Robsdfsin", email: "ereesfsdrereser", password:"4xcv353"},
